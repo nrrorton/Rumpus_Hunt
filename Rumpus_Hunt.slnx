@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rumpus_Hunt.vcxproj" Id="67d572e9-e869-452a-9ba1-553340dea0bf" />
+</Solution>
